@@ -41,7 +41,7 @@ import {
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { CartProvider } from '@/hooks/use-cart';
-import { ShoppingCartButton } from '@/components/store/shopping-cart';
+import { ShoppingCartButton } from '@/components/store/shopping-cart-button';
 
 const navItems = [
   { href: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
