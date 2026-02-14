@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "A pack of sanitary pads",
+      "imageUrl": "https://images.unsplash.com/photo-1712775337261-588dbf0c4955?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW5pdGFyeSUyMHBhZHN8ZW58MHx8fHwxNzcxMDY5MjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sanitary pads"
+    },
+    {
+      "id": "prod_2",
+      "description": "A menstrual cup",
+      "imageUrl": "https://images.unsplash.com/photo-1606226287089-5b5896241e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZW5zdHJ1YWwlMjBjdXB8ZW58MHx8fHwxNzcxMDY5MjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "menstrual cup"
+    },
+    {
+      "id": "prod_3",
+      "description": "A women's hygiene kit",
+      "imageUrl": "https://images.unsplash.com/photo-1765516976457-550bd5f6f708?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoeWdpZW5lJTIwa2l0fGVufDB8fHx8MTc3MTA2OTI0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hygiene kit"
+    },
+    {
+      "id": "prod_4",
+      "description": "Organic cotton tampons",
+      "imageUrl": "https://images.unsplash.com/photo-1698625799324-346a6145b973?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0YW1wb25zfGVufDB8fHx8MTc3MTA2OTI0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tampons"
+    },
+    {
+      "id": "prod_5",
+      "description": "Pain relief patches",
+      "imageUrl": "https://images.unsplash.com/photo-1634639358015-56eb8cddaf12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYWluJTIwcmVsaWVmfGVufDB8fHx8MTc3MTAwNDQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pain relief"
+    },
+    {
+      "id": "prod_6",
+      "description": "Herbal tea for cramps",
+      "imageUrl": "https://images.unsplash.com/photo-1648455321715-e8ed86188c0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoZXJiYWwlMjB0ZWF8ZW58MHx8fHwxNzcwOTk4OTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "herbal tea"
+    }
+  ]
 }
